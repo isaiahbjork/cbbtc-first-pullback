@@ -1,0 +1,7 @@
+{
+  "name": "cbbtc-first-pullback",
+  "private": true,
+  "type": "module",
+  "description": "A paper-trading bot for make.fun's 24-hour cbBTC race: an early sliced ride on the first pullback, then a washout-bounce second leg.",
+  "license": "MIT"
+}
