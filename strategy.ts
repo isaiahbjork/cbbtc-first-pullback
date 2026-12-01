@@ -35,7 +35,11 @@ export class FirstPullback {
   private buyLeft = 0;
   private sellLeft = 0;
 
-  constructor(private readonly p: Params = PARAMS) {}
+  private readonly p: Params;
+
+  constructor(p: Params = PARAMS) {
+    this.p = p;
+  }
 
   /** Highest close of the last H bars, bar i included. */
   private high(i: number, H: number): number {
